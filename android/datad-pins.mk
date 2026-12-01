@@ -3,10 +3,10 @@
 #
 # The closed peers the open libraries and the daemon were written against, as path:SHA-256 under the
 # vendor tree (vendor/fairphone/FP6/files). The layouts in crates/nicm-abi and crates/libnicm-dsi were read from these
-# files (generation 16.111.0, the same bytes ship in 16.115.0). A different file is a different closed side: the build stops until
+# files of 16.111.0 and checked again against generation 17.43.0, the files pinned here. A different file is a different closed side: the build stops until
 # the layouts are checked again and the pin is changed on purpose. The pin check reads this
 # file too.
 DATAD_PINS := \
-    vendor/lib64/libdsi_netctrl.so:2ee1b335f19d8cea81de3cb5a0dd49c49bd47010df07b63d75852909a0aa838f \
-    vendor/lib64/libqdi.so:12c0b05109d1050cb24cda5016d1c639fa724c77706cac4576bae48ad24b502e \
-    vendor/lib64/libqcrilDataModule.so:6d634ef10258e5ff675de631f82c7ee9d78b749095ff2bfc0886dd20c3e11db9
+    vendor/lib64/libdsi_netctrl.so:1532ce6938c3365e7f0dea072692041f17f92569df386336bc26649cfe7d8766 \
+    vendor/lib64/libqdi.so:96671cd0f73bc5fac5282299332bf0e1c335ded44c0170508b201d45671aa9e6 \
+    vendor/lib64/libqcrilDataModule.so:033160a2cfe58c76fc885d4f0973d1a58c10259c5b3c1d18f61ee134845b2ee8
